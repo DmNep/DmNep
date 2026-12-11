@@ -6,7 +6,7 @@
 
 **Сейчас**
 
-- [**volya**](https://github.com/DmNep/volya) — маленький кодирующий агент под Windows. Один инструмент (`powershell`), только стандартная библиотека Python, Anthropic или любой локальный сервер с OpenAI-совместимым API.
+- [**volya**](https://github.com/DmNep/volya) — маленький кодирующий агент под Windows. Полная свобода, никаких ограничений: без песочницы, запретов и подтверждений. Один инструмент (`powershell`), только стандартная библиотека Python, Anthropic или любой локальный сервер с OpenAI-совместимым API.
 - [**zyabra**](https://github.com/DmNep/zyabra) — локальный переключатель раскладки RU/EN. Ничего не сохраняет и не выходит в сеть. [Последний релиз](https://github.com/DmNep/zyabra/releases/latest).
 - [**x_connector**](https://github.com/DmNep/x_connector) — внеполосная консоль Windows ↔ Linux по аудиокабелю. Команды в одну сторону, сетка VT100 обратно. Нужна, чтобы починить сеть на сервере, когда сети нет. Python, только stdlib. [Хабр](https://habr.com/ru/articles/1088862/)
 - [**OpenSXM**](https://github.com/DmNep/OpenSXM) — открытая плата на пять бюджетных V100 SXM2, NVLink к соседней плате. Цепочка под большие локальные модели. Пока план и макеты.

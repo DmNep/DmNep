@@ -6,7 +6,7 @@ I write tools and I build hardware. 1C tooling, local-first utilities, out-of-ba
 
 **Now**
 
-- [**volya**](https://github.com/DmNep/volya) — a small coding agent for Windows. One tool (`powershell`), Python stdlib only, Anthropic or any OpenAI-compatible local server.
+- [**volya**](https://github.com/DmNep/volya) — a small coding agent for Windows. Full freedom, no restrictions: no sandbox, nothing forbidden, no confirmations. One tool (`powershell`), Python stdlib only, Anthropic or any OpenAI-compatible local server.
 - [**zyabra**](https://github.com/DmNep/zyabra) — local RU/EN keyboard layout switcher. Stores nothing, talks to no network. [Latest release](https://github.com/DmNep/zyabra/releases/latest).
 - [**x_connector**](https://github.com/DmNep/x_connector) — out-of-band Windows ↔ Linux console over an audio cable. Commands one way, a VT100 grid back. For when the network is the thing you are repairing. Python, stdlib only. [Habr](https://habr.com/ru/articles/1088862/) · [English README](https://github.com/DmNep/x_connector/blob/master/README.en.md)
 - [**OpenSXM**](https://github.com/DmNep/OpenSXM) — open board for five cheap V100 SXM2 GPUs, NVLink to the next board. Aimed at a chain for large local models. Plan and mockups so far.
