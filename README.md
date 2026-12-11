@@ -14,7 +14,7 @@ I write tools and I build hardware. 1C tooling, local-first utilities, out-of-ba
 **Local software**
 
 - [**zyrik**](https://github.com/DmNep/zyrik) — screenshots that do not leak: no network, disk only on Ctrl+S, paste-and-gone. [Latest release](https://github.com/DmNep/zyrik/releases/latest)
-- [**rdp_conn**](https://github.com/DmNep/rdp_conn) — an RDP side-channel through the clipboard
+- [**rdp_conn**](https://github.com/DmNep/rdp_conn) — an RDP side-channel through the clipboard. [Habr](https://habr.com/ru/articles/1119124/)
 
 **Hardware and local AI**
 

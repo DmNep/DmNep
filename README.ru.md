@@ -14,7 +14,7 @@
 **Локальные программы**
 
 - [**zyrik**](https://github.com/DmNep/zyrik) — снимки экрана, которые никуда не утекают: без сети, на диск только по Ctrl+S, вставили — и снимок исчез. [Последний релиз](https://github.com/DmNep/zyrik/releases/latest)
-- [**rdp_conn**](https://github.com/DmNep/rdp_conn) — канал RDP через буфер обмена
+- [**rdp_conn**](https://github.com/DmNep/rdp_conn) — канал RDP через буфер обмена. [Хабр](https://habr.com/ru/articles/1119124/)
 
 **Железо и локальный ИИ**
 
